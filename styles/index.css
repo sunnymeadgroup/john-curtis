@@ -1,0 +1,111 @@
+
+    /* ============================================
+       EDIT ME: colours live here.
+       ============================================ */
+    :root {
+      --ink: #101820;         /* near black, headings and dark sections */
+      --charcoal: #1d2733;
+      --volt: #ffc907;        /* electric yellow accent */
+      --volt-dark: #e0ae00;
+      --text: #2b3440;
+      --muted: #66707c;
+      --paper: #ffffff;
+      --soft: #f5f6f8;
+      --line: #e2e6ea;
+      --green: #25D366;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--text); background: var(--paper); line-height: 1.6; }
+    a { color: var(--ink); }
+    h1, h2, h3 { line-height: 1.15; margin: 0 0 0.5em; color: var(--ink); }
+    h1 { font-size: 2.6rem; }
+    h2 { font-size: 1.8rem; }
+    h3 { font-size: 1.1rem; }
+    p { margin: 0 0 1em; }
+    .wrap { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+    section { padding: 64px 0; }
+    .alt { background: var(--soft); }
+    .sub { color: var(--muted); max-width: 640px; }
+
+    /* Top bar */
+    .topbar { background: var(--ink); color: #cfd6de; font-size: 0.9rem; }
+    .topbar .wrap { display: flex; justify-content: space-between; align-items: center; height: 38px; }
+    .topbar a { color: var(--volt); text-decoration: none; font-weight: 700; }
+    .topbar .r { display: flex; gap: 16px; }
+
+    /* Header */
+    header { position: sticky; top: 0; z-index: 10; background: var(--paper); border-bottom: 1px solid var(--line); }
+    header .wrap { display: flex; align-items: center; justify-content: space-between; height: 66px; }
+    .brand { text-decoration: none; color: var(--ink); font-weight: 800; font-size: 1.2rem; display: flex; align-items: center; gap: 10px; }
+    .brand .bolt { width: 30px; height: 30px; background: var(--volt); border-radius: 6px; display: flex; align-items: center; justify-content: center; }
+    .brand .bolt svg { width: 18px; height: 18px; }
+    nav a { margin-left: 20px; text-decoration: none; color: var(--muted); font-size: 0.95rem; }
+    nav a:hover { color: var(--ink); }
+    nav .call { background: var(--volt); color: var(--ink); padding: 8px 14px; border-radius: 6px; font-weight: 700; }
+
+    /* Buttons */
+    .btn { display: inline-flex; align-items: center; gap: 10px; padding: 13px 22px; border-radius: 6px; background: var(--volt); color: var(--ink); font-weight: 700; text-decoration: none; transition: background 0.15s; }
+    .btn:hover { background: var(--volt-dark); }
+    .btn-wa { background: var(--green); color: #fff; }
+    .btn-wa:hover { background: #1DA851; }
+    .btn svg { width: 20px; height: 20px; }
+    .btn-outline { background: transparent; border: 2px solid rgba(255,255,255,0.55); color: #fff; }
+    .btn-outline:hover { background: rgba(255,255,255,0.12); }
+
+    /* Hero */
+    .hero { padding: 100px 0; background: linear-gradient(135deg, var(--ink) 0%, var(--charcoal) 100%); color: #dfe4ea; }
+    .hero h1 { color: #fff; }
+    .hero .lead { font-size: 1.2rem; max-width: 600px; color: #c3cad3; }
+    .hero .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+    .pill { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,201,7,0.15); color: var(--volt); border: 1px solid rgba(255,201,7,0.4); font-size: 0.85rem; font-weight: 700; padding: 6px 12px; border-radius: 999px; margin-bottom: 18px; }
+    .stars { color: var(--volt); letter-spacing: 1px; }
+
+    /* Trust strip */
+    .trust { background: var(--volt); color: var(--ink); padding: 16px 0; }
+    .trust .wrap { display: flex; flex-wrap: wrap; gap: 10px 32px; justify-content: center; font-weight: 700; font-size: 0.95rem; }
+
+    /* Grid */
+    .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+    .card { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 22px; border-top: 4px solid var(--volt); }
+    .card h3 { margin-bottom: 6px; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.97rem; }
+
+    /* Why */
+    .why { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+    .why div { border-left: 4px solid var(--volt); padding-left: 16px; }
+    .why strong { display: block; color: var(--ink); font-size: 1.05rem; margin-bottom: 4px; }
+
+    /* Reviews */
+    .reviews { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .review { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 22px; }
+    .review .stars { margin-bottom: 8px; display: block; }
+    .review p { margin: 0 0 8px; font-style: italic; }
+    .review small { color: var(--muted); }
+    .yell { text-align: center; margin-top: 22px; }
+
+    /* Areas */
+    .areas { display: flex; flex-wrap: wrap; gap: 8px; }
+    .areas span { background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: 0.92rem; }
+
+    /* Contact */
+    .contact-box { background: var(--ink); color: #dfe4ea; border-radius: 12px; padding: 36px; text-align: center; }
+    .contact-box h2 { color: #fff; }
+    .contact-box .num { font-size: 2rem; font-weight: 800; color: var(--volt); margin: 6px 0 2px; text-decoration: none; display: block; }
+    .contact-box .hrs { color: #aeb7c2; margin-bottom: 18px; }
+    .contact-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+    .wa-float { position: fixed; right: 20px; bottom: 20px; width: 56px; height: 56px; border-radius: 50%; background: var(--green); display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 14px rgba(0,0,0,0.25); z-index: 20; }
+    .wa-float svg { width: 28px; height: 28px; }
+
+    footer { background: var(--charcoal); color: #9aa5b1; padding: 32px 0; font-size: 0.9rem; }
+    footer a { color: #cfd6de; }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 2rem; }
+      nav a:not(.call) { display: none; }
+      .hero { padding: 64px 0; }
+      .topbar .r span:first-child { display: none; }
+    }
+  
